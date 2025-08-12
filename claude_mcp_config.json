@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "stripe": {
+      "command": "node",
+      "args": [
+        "/Users/jessychen/Desktop/projects/tutoring_crm/stripe_mcp/dist/index.js"
+      ],
+      "env": {
+        "STRIPE_SECRET_KEY": ""
+      }
+    }
+  }
+}
